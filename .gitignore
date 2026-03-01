@@ -1,0 +1,30 @@
+# Build artifacts
+zig-cache/
+.zig-cache/
+zig-out/
+*.o
+*.a
+*.so
+*.dylib
+
+# Executable
+zig-yomiage
+
+# Environment variables (Token を含むため)
+.env
+.env.local
+
+# Audio files
+*.wav
+*.mp3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS specific
+Thumbs.db
